@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.pkl
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+
+# Env
+.env
+!.env.example
+
+# Misc
+.DS_Store
+*.log
+/tmp/reports/

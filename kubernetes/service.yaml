@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: threatintel-backend
+spec:
+  selector:
+    app: threatintel-backend
+  ports:
+    - protocol: TCP
+      port: 8000
+      targetPort: 8000
+  type: ClusterIP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: threatintel-frontend
+spec:
+  selector:
+    app: threatintel-frontend
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: LoadBalancer
